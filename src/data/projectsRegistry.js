@@ -1,5 +1,5 @@
-// Central registry of all portfolio projects.
-// To add a new project later, simply append a new object to PROJECTS_REGISTRY.
+// Central registry of all completed portfolio projects.
+// When you finish a new project later, add a new object to PROJECTS_REGISTRY below.
 export const PROJECT_CATEGORIES = ['All', 'Data Analytics & BI', 'Data Science & ML'];
 
 export const PROJECTS_REGISTRY = [
@@ -19,20 +19,21 @@ export const PROJECTS_REGISTRY = [
     stack: ['Tableau Public', 'Python ETL', 'Data Quality Audit', 'Combined Sets & LOD'],
     thumbnailType: 'superstore',
   },
+  /* Template for adding your next completed project:
   {
-    id: 'jakarta-traffic-random-forest',
+    id: 'your-next-project-slug',
     category: 'Data Science & ML',
-    badge: 'Undergraduate Thesis • Applied ML',
-    status: 'Holdout Eval In Progress',
-    title: 'Jakarta Corridor Traffic Congestion Prediction Engine',
-    summary:
-      'End-to-end TomTom Traffic API pipeline across 30 monitoring points on 4 major Jakarta corridors, engineering 20 current, temporal, and lag/delta features for 3-class Random Forest congestion forecasting (~20.6-min horizon).',
+    badge: 'Machine Learning Case Study',
+    status: 'Completed',
+    title: 'Your Next Project Title',
+    summary: 'Concise 2-sentence problem statement and verified business impact.',
     metrics: [
-      { label: 'Monitoring Points', value: '30 Points', tone: 'blue' },
-      { label: 'Engineered Features', value: '20 Features', tone: 'emerald' },
-      { label: 'Temporal CV Fits', value: '120 Fits', tone: 'blue' },
+      { label: 'Metric 1', value: '00%', tone: 'emerald' },
+      { label: 'Metric 2', value: '00', tone: 'blue' },
+      { label: 'Metric 3', value: '00', tone: 'blue' },
     ],
-    stack: ['Python', 'Random Forest', 'TomTom Traffic API', 'Temporal CV', 'Streamlit'],
-    thumbnailType: 'traffic',
+    stack: ['Python', 'scikit-learn', 'Streamlit'],
+    thumbnailType: 'superstore',
   },
+  */
 ];

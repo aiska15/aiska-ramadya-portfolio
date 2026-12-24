@@ -54,7 +54,7 @@ export default function StudioHero({ onOpenSuperstore }) {
   const ribbonTopText =
     '</> AISKA RAMADYA </> BUSINESS INTELLIGENCE </> TABLEAU PUBLIC </> PYTHON ETL </> MARGIN DIAGNOSTICS ';
   const ribbonBottomText =
-    '</> DATA ANALYTICS </> RANDOM FOREST ML </> TOMTOM TRAFFIC API </> JAKARTA, ID </> ZERO AI SLOP ';
+    '</> DATA ANALYTICS </> COMBINED SETS & LOD </> RETURN DEDUPLICATION </> JAKARTA, ID </> ZERO AI SLOP ';
 
   return (
     <section className="relative min-h-[92vh] w-full overflow-hidden bg-[#121519] studio-grain flex flex-col justify-between border-b border-white/10">
@@ -174,7 +174,7 @@ export default function StudioHero({ onOpenSuperstore }) {
                 DELIVER
               </div>
               <div className="font-mono text-[9px] tracking-widest">
-                PROFIT RATIO 12.56% • 30 NODES
+                PROFIT RATIO 12.56% • 296 RETURNS
               </div>
             </div>
 
@@ -191,7 +191,7 @@ export default function StudioHero({ onOpenSuperstore }) {
                   <span className="font-display font-extrabold text-3xl tracking-tight text-white">AR</span>
                 </div>
                 <span className="font-mono text-[10px] uppercase tracking-[0.2em] px-2.5 py-1 rounded-full bg-[#111317]/80 text-[#A7F3D0] border border-white/15">
-                  BI &amp; ML Analyst
+                  BI &amp; Data Analyst
                 </span>
                 <p className="mt-2 font-serif italic text-lg text-[#052E16] font-semibold">
                   Aiska Ramadya
@@ -259,7 +259,7 @@ export default function StudioHero({ onOpenSuperstore }) {
           </span>
           <span className="text-white/20">/</span>
           <span>
-            <strong className="text-[#84CC16]">30</strong> Jakarta ML Nodes
+            <strong className="text-[#84CC16]">14</strong> Whale Accounts
           </span>
         </div>
       </div>
